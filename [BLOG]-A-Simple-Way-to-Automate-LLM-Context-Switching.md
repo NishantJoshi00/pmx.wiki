@@ -1,4 +1,4 @@
-# How PMX Saves Me 30 Minutes Every Day (And My Sanity)
+# PMX: A Simple Way to Automate LLM Context Switching
 
 Last Tuesday, 2:47 AM. I'm deep in a gnarly bug in our payment processing system. Claude is helping me trace through the async flow when suddenly I need to context switch - critical security PR just came in for one of my open source projects.
 
