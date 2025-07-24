@@ -143,8 +143,6 @@ pmx new your-first-profile
 
 That's it. Start with one project. Document the weird stuff. The decisions that made sense at the time. The gotchas that cost you hours. The "we do it this way because..." explanations.
 
-Or if you're really lazy (and I respect that), check out the [community profiles](https://github.com/pmx-profiles). Someone's probably already documented the exact stack you're using. Steal it. Modify it. Make it yours. That's the beauty of open source – we're all lazy together.
-
 ## The Plot Twist
 
 Here's the meta part that'll either make you laugh or groan: I have a pmx profile for writing blog posts. 
